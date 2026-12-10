@@ -2,5 +2,6 @@
 
 ## Environment
 
-* riscv64-unknown-elf-gcc built from source (tag: 2026.12.08)
 * CMake 3.27
+* riscv64-unknown-elf-gcc built from source (commit: b1c9a1b1427ed68cca5752a9b23bea7c049a669e)
+* Spike (commit: d1295e88118bbe4a568f823c376ad56534ace7cb)
