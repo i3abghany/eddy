@@ -1,8 +1,11 @@
 # eddy
 
-## Environment
+## Setup
 
-* CMake 3.27
-* riscv64-unknown-elf-gcc built from source (commit: b1c9a1b1427ed68cca5752a9b23bea7c049a669e)
-* Spike (commit: d1295e88118bbe4a568f823c376ad56534ace7cb)
-* riscv-tests (commit: 5cb0e0fb635eb5d5507850b5b7b9aaf807bc9040)
+```sh
+tools/bootstrap.sh --check    # report only
+tools/bootstrap.sh            # build and install whatever is missing or not at its pinned commit
+export PATH="$HOME/opt/riscv-eddy/bin:$PATH"
+```
+
+The toolchain and Spike are built from the submodule commits listed in [docs/verification.md](docs/verification.md#pinned-versions) and installed into `~/opt/riscv-eddy` (override with `--prefix` or `EDDY_TOOLS_PREFIX`).
